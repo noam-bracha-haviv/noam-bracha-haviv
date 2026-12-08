@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Noam
 
-<!--
-**noam-bracha-haviv/noam-bracha-haviv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product designer with a background in industrial design (Bezalel). I work across Figma, Claude Design and Claude Code to design, build interactive prototypes and bring my case studies to life.
 
-Here are some ideas to get you started:
+At Better Health, I design the at-home VR onboarding journey for adults 65+, across web, mobile and in-headset interfaces. I'm currently designing a new companion app for patients.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Live work
+
+- **[Portfolio](https://noam-bracha-haviv.github.io/new-portfolio/)**
+- **[Better Health case study](https://better-health-case-study.vercel.app/)**: VR onboarding for older adults, from research to shipped pre-arrival guide
+- **[Nest in City case study](https://noam-bracha-haviv.github.io/nest-in-city/)**: research-led design of nesting habitats for wild bees
+- **[Nest in City concept site](https://noam-bracha-haviv.github.io/nestincity-website/)**: the project's concept website
+
+### How I work
+
+I version my work here and publish it through GitHub Pages and Vercel.
+
+[LinkedIn](https://www.linkedin.com/in/noam-bracha-haviv-6a7ba6267) · bekihaviv123@gmail.com
